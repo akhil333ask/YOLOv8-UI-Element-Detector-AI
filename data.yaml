@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['close', 'icon', 'image', 'popup', 'return']
+
+roboflow:
+  workspace: chickenbeauty
+  project: app-icon
+  version: 56
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/chickenbeauty/app-icon/dataset/56
